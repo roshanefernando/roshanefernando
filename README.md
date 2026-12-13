@@ -11,7 +11,7 @@ I enjoy turning ideas into practical projects, learning how things work under th
 ## 🧑‍💻 About Me
 
 - 🎓 **Computer Engineering Undergraduate**
-- 🇱🇰 From **Sri Lanka**
+- <img src="https://flagcdn.com/w40/lk.png" width="22" alt="Sri Lanka Flag"> From **Sri Lanka**
 - 💻 Interested in **Software Development & Computer Engineering**
 - 🚀 Currently building projects with **C++, Python, Kotlin & Android**
 - 🌐 Exploring **Computer Networks, Operating Systems & System Design**
@@ -62,11 +62,65 @@ I enjoy turning ideas into practical projects, learning how things work under th
 
 ## 🚀 Featured Projects
 
-### 📱 UniMate — University Companion
+### 🚑 Emergency Response & Ambulance Coordination System
 
-An Android application designed to help university students manage their academic and personal activities.
+A real-time emergency response and ambulance coordination platform designed to connect patients, ambulance drivers, dispatchers, hospitals, and administrators.
 
-**Features:**
+**Key Features:**
+
+- 📱 Android application for patients and ambulance drivers
+- 🚑 Emergency response and ambulance coordination
+- 🏥 Hospital and dispatcher web portals
+- 🖥️ Administrative management dashboard
+- 🔄 Real-time communication and coordination
+
+**Technologies:**  
+`Kotlin` `Android` `React` `JavaScript` `Node.js`
+
+---
+
+### ⚙️ Automated CI/CD Deployment & Monitoring Platform
+
+A DevOps-focused project demonstrating automated software delivery, containerization, application deployment, and infrastructure monitoring using a FastAPI task management application.
+
+**Key Features:**
+
+- 🔄 Automated CI/CD pipelines
+- 🐳 Docker containerization
+- ☸️ Kubernetes deployment
+- 📊 Application and infrastructure monitoring
+- 🗄️ PostgreSQL database integration
+- 🔌 REST API development
+
+**Technologies:**  
+`Python` `FastAPI` `Docker` `Kubernetes` `PostgreSQL` `CI/CD` `DevOps`
+
+---
+
+### 🌱 Smart IoT Environmental Monitoring System
+
+An end-to-end IoT solution designed to collect, transmit, store, and visualize environmental sensor data in real time.
+
+**Key Features:**
+
+- 🌡️ Temperature and humidity monitoring
+- 🌬️ Atmospheric pressure monitoring
+- ☀️ Ambient light intensity monitoring
+- 📡 MQTT-based IoT communication
+- 📊 Interactive real-time web dashboard
+- 📈 Historical environmental data analysis
+- 🐳 Containerized backend services
+
+**Technologies:**  
+`ESP32-S3` `BME280` `BH1750` `MQTT` `FastAPI` `PostgreSQL` `Docker` `JavaScript`
+
+---
+
+### 📱 UniMate LK — University Companion
+
+An Android application designed to help university students manage their academic, financial, and personal activities through a unified mobile platform.
+
+**Key Features:**
 
 - 📊 GPA Calculator
 - 💰 Expense Tracker
@@ -79,15 +133,40 @@ An Android application designed to help university students manage their academi
 
 ---
 
+### 💰 UniExpense — Personal Expense Tracker
+
+An Android expense tracking application designed to help users manage their personal finances and monitor their spending habits.
+
+**Core Functionality:**
+
+- 💵 Personal expense management
+- 🧾 Daily expense tracking
+- 📊 Spending monitoring
+- 📱 Mobile-based financial management
+
+**Technologies:**  
+`Kotlin` `Android`
+
+---
+
 ### 🎓 University Course Registration & Management System
 
-A **C++17 Object-Oriented Programming project** designed to manage university courses, users, registrations, timetables, and attendance.
+A C++17 Object-Oriented Programming project designed to manage university academic operations, demonstrating fundamental software engineering and OOP principles.
 
-**Concepts:**
+**Key Features:**
 
+- 👨‍🎓 Student and user management
+- 📚 Course management
+- 📝 Course registration
+- 📅 Timetable management
+- ✅ Attendance management
+- 📂 File-based data handling
+
+**Technologies & Concepts:**  
 `C++17` `OOP` `Inheritance` `Polymorphism` `Encapsulation` `UML` `File Handling`
 
 ---
+
 
 ## 🌱 Currently Learning
 
